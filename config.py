@@ -1,5 +1,6 @@
 from pynput.keyboard import Key
 
+
 special_chars = {
     # Swedish
     "å": "ALTCHAR 0229",
